@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CalcATF</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Relasi Rekurensi Linier Homogen</h1>
+        
+        <div class="input-section">
+            <h2>Input Data</h2>
+            
+            <div class="form-group">
+                <label for="order">Pilih Orde Relasi Rekurensi:</label>
+                <select id="order">
+                    <option value="1">Orde 1</option>
+                    <option value="2" selected>Orde 2</option>
+                    <option value="3">Orde 3</option>
+                    <option value="4">Orde 4</option>
+                    <option value="5">Orde 5</option>
+                    <option value="6">Orde 6</option>
+                    <option value="7">Orde 7</option>
+                    <option value="8">Orde 8</option>
+                    <option value="9">Orde 9</option>
+                    <option value="10">Orde 10</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Koefisien Relasi Rekurensi:</label>
+                <div class="coefficients" id="coefficients-container">
+                    <!-- Koefisien akan diisi secara dinamis -->
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Kondisi Awal:</label>
+                <div class="initial-conditions" id="initial-conditions-container">
+                    <!-- Kondisi awal akan diisi secara dinamis -->
+                </div>
+            </div>
+            
+            <button id="solve-btn">Selesaikan</button>
+        </div>
+        
+        <div class="solution-section" id="solution-section" style="display: none;">
+            <h2>Langkah Penyelesaian</h2>
+            <div id="steps-container">
+                <!-- Langkah-langkah penyelesaian akan ditampilkan di sini -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Tambahkan library math.js untuk operasi bilangan kompleks -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
